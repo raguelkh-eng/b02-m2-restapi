@@ -6,7 +6,7 @@ plugins {
 
 group = 'kh.edu.istad'
 version = '0.0.1-SNAPSHOT'
-description = 'b02-m2-restapi'
+description = 'b02-m2-stock-ms'
 
 java {
     toolchain {
